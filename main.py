@@ -4,9 +4,9 @@
 import os
 
 LINE = (
-    "In 2030, Mom will text 'eat' at 12:05, the rice cooker will confirm "
-    "to her whether I actually did, and she'll reply 'good' before I even "
-    "sit down."
+    "In 2030, Mom texts 'eat' at 12:05. The rice cooker tells her I "
+    "haven't. She replies 'I know. It's keeping yours warm' — from 800 "
+    "km away."
 )
 
 
